@@ -1,0 +1,6 @@
+Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\anton\AppData\Roaming\mongodb'
+books: 10 identical records
+authors: 10 identical records
+users: 10 identical records
+available_books: 6 identical records
+Archive bytes: 2972

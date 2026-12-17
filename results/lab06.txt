@@ -1,0 +1,18 @@
+Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\anton\AppData\Roaming\mongodb'
+=== Лабораторна робота № 6. MongoDB ===
+Документів books/authors/users: [10,10,10]
+CRUD: {"read":[{"title":"Кобзар"},{"title":"Захар Беркут"},{"title":"Тигролови"},{"title":"Земля"},{"title":"Вершники"}],"updated":3,"deleted":1,"remaining":2}
+Індекси: ["_id_","title_idx","catalog_unique","genres_idx","available_year","search_text","branch_geo"]
+Без індексу: {"medianMs":7,"nReturned":1,"totalDocsExamined":20000,"totalKeysExamined":0}
+З індексом: {"medianMs":0,"nReturned":1,"totalDocsExamined":1,"totalKeysExamined":1}
+Складний пошук: [{"title":"Тигролови"},{"title":"Вершники"},{"title":"Тіні забутих предків"},{"title":"Кобзар"}]
+Жанри: [{"_id":"українська література","count":10,"avgPages":184.8},{"_id":"повість","count":4,"avgPages":160},{"_id":"роман","count":3,"avgPages":266.6666666666667},{"_id":"драма","count":1,"avgPages":120},{"_id":"новела","count":1,"avgPages":48},{"_id":"поезія","count":1,"avgPages":240}]
+Lookup: [{"title":"Кобзар","author":"Тарас Шевченко"},{"title":"Лісова пісня","author":"Леся Українка"},{"title":"Захар Беркут","author":"Іван Франко"}]
+Доступних книг у представленні: 7
+Ключів у складеному індексі: 7
+Пошук за текстом: [{"title":"Тіні забутих предків","score":1.725},{"title":"Лісова пісня","score":1.7000000000000002}]
+Пошук «Карпатами»: ["Захар Беркут","Тіні забутих предків"]
+Код відмови JSON Schema: 121
+Книги до 5 км від центру Києва: [{"title":"Кобзар","branch":{"city":"Київ"}},{"title":"Камінний хрест","branch":{"city":"Київ"}},{"title":"Тіні забутих предків","branch":{"city":"Київ"}},{"title":"Місто","branch":{"city":"Київ"}}]
+Журнал зміни доступності: {"_id":"b1","title":"Кобзар","available":false,"version":2,"history":[{"version":1,"available":true,"archivedAt":"2026-12-02T20:45:24.739Z"}]}
+Усі перевірки MongoDB пройдено.

@@ -1,0 +1,24 @@
+Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\anton\AppData\Roaming\mongodb'
+[
+  {
+    name: 'localhost:27161',
+    stateStr: 'PRIMARY',
+    health: 1
+  },
+  {
+    name: 'localhost:27162',
+    stateStr: 'SECONDARY',
+    health: 1
+  },
+  {
+    name: 'localhost:27163',
+    stateStr: 'SECONDARY',
+    health: 1
+  }
+]
+Secondary on localhost:27162
+Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\anton\AppData\Roaming\mongodb'
+Books on secondary: 10
+Secondary on localhost:27163
+Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\anton\AppData\Roaming\mongodb'
+Books on secondary: 10
